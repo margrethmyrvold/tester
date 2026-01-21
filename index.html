@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min første nettside</title>
+
+<style>
+ 
+.mainheadline {
+    font-size: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.headline {
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif
+}
+
+
+.paragraph1 {
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.paragraph2 {
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif
+}
+
+.paragraph3 {
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif
+}
+
+.checklist {
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif
+} 
+
+#meldingsboks {
+    position: relative;
+    width: 320 px;
+    margin-top: 15px; 
+    border: 2px solid steelblue;
+    background-color: #f0f8ff;
+    border-radius: 8px; 
+}
+
+#lukkknapp {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    border: none;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.skjult {
+    display: none;
+}
+   </style> 
+</head> 
+
+<body>
+    <h1 style="color: steelblue;" class="mainheadline">VELKOMMEN TIL MIN FØRSTE NETTSIDE</h1>
+    <h2 style="color: lightsteelblue;" class="headline">INTRODUKSJON AV NETTISEN </h2>
+
+    <p class="paragraph1">
+        Jeg er student på Get Academy og har derfor laget en enkel nettside med noen morsomme funksjoner som jeg har lært meg å bruke.
+    </p>
+
+    <p class="paragraph2">Blant annet:</p>
+
+    <ul class="checklist">
+        <li>Denne punktlisten</li>
+        <li>En knapp som gir deg en beskjed når du trykker på den</li>
+        <li>Link til Get Academy sin nettside</li>
+    </ul>
+ 
+    </div id="meldingsboks" class="skjult">
+    <button id="lukkknapp">x</button>
+    <p id="meldingsTekst"></p>
+    </div>
+
+    <p class="paragraph3">
+        Gjerne gi meg en tilbakemelding på hva du synes til marmy@getacademy.no
+     </p>
+
+     <script src="script.js"></script>
+
+</body>
+    
+
+<script>
+const knapp = document.getElementById("minKnapp");
+const boks = document.getElementById("meldingsboks");
+const tekst = document.getElementById("meldingsTekst");
+const lukk = document.getElementById("lukkKnapp"); 
+
+knapp.addEventListener("click", visMelding);
+lukk.addEventListener("click", skjulMelding)
+
+function visMelding() {
+    consr meldinger = [
+        "Hei, dette er en melding!",
+        "Du trykket på knappen!!",
+        "Takk for at du tester nettsiden",
+        "Dette er en informasjonsboks",
+    ];
+
+    tekst.innerText = 
+    meldinger[Math.floor(Math.random() * meldinger.length)];
+
+    boks.classList.remove("skjult"); 
+}
+
+function skjulMelding() {
+    boks.classList.add("skjult"); 
+}
+
+    </script>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
